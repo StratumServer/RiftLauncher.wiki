@@ -1,5 +1,3 @@
-# Contributors
-
 The names of everyone who contributed to RiftLauncher and to VS Launcher, the project it was forked from.
 
 ## RiftLauncher (Stratum team)

@@ -1,5 +1,3 @@
-# Concepts
-
 A small glossary of terms used throughout RiftLauncher.
 
 ## VS Versions

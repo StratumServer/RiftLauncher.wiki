@@ -1,5 +1,3 @@
-# Translation, Option 1: edit the JSON by hand
-
 This is the fastest way to get started, but the hardest to keep updated: every time new keys are added, you'll need to find and translate them manually with no tooling to help.
 
 1. **Download [en-US.json](https://github.com/StratumServer/RiftLauncher/blob/main/src/renderer/src/locales/en-US.json).** This is the base language file and contains every key.

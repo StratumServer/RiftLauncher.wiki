@@ -1,5 +1,3 @@
-# Translation, Option 2: VS Code with i18n Ally (recommended)
-
 This takes longer to set up the first time, but once it's configured it's the easier option to keep translating from: a visual interface shows missing keys, offers one-click machine translation as a starting point, and lets other people leave notes on entries.
 
 ## First-time setup

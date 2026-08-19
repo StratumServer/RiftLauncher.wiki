@@ -1,12 +1,10 @@
-# Install Vintage Story
-
 ## Automatic installation (recommended)
 
 RiftLauncher exists to make this easy, so this is the best way to install Vintage Story: it does everything for you.
 
 1. **Install a VS Version.** [Watch: installing a new version](https://www.youtube.com/watch?v=1IW5Cl3QZqQ)
 2. **Add an Installation**, the data folder that holds your worlds, configs and maps. [Watch: adding a new installation](https://www.youtube.com/watch?v=iALICHfAigU)
-3. Head to [Play Vintage Story](Game-Client-Play).
+3. Head to [Play Vintage Story](https://github.com/StratumServer/RiftLauncher/wiki/Game-Client-Play).
 
 If the automatic installation doesn't work for you, try the manual route below and add the result to RiftLauncher afterward.
 
@@ -18,7 +16,7 @@ Installing through RiftLauncher's own install flow is still the easiest path, si
 
 1. Go to the [Vintage Story Client Area](https://account.vintagestory.at/) and download the `.exe` for the version you want.
 2. Install it like any other program, choosing your install folder.
-3. Follow [Vintage Story is already installed](Game-Client-Already-Installed) to add it to RiftLauncher.
+3. Follow [Vintage Story is already installed](https://github.com/StratumServer/RiftLauncher/wiki/Game-Client-Already-Installed) to add it to RiftLauncher.
 
 ### Ubuntu and derivatives
 
@@ -30,7 +28,7 @@ Installing through RiftLauncher's own install flow is still the easiest path, si
    sudo chmod +x ./Vintagestory
    ```
 
-4. Follow [Vintage Story is already installed](Game-Client-Already-Installed) to add it to RiftLauncher.
+4. Follow [Vintage Story is already installed](https://github.com/StratumServer/RiftLauncher/wiki/Game-Client-Already-Installed) to add it to RiftLauncher.
 
 ### Arch and derivatives
 
@@ -48,4 +46,4 @@ Installing through RiftLauncher's own install flow is still the easiest path, si
    sudo chmod +x ./Vintagestory
    ```
 
-4. Follow [Vintage Story is already installed](Game-Client-Already-Installed) to add it to RiftLauncher.
+4. Follow [Vintage Story is already installed](https://github.com/StratumServer/RiftLauncher/wiki/Game-Client-Already-Installed) to add it to RiftLauncher.

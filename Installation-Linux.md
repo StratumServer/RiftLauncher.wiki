@@ -1,5 +1,3 @@
-# Installing on Linux
-
 RiftLauncher publishes three Linux build types: AppImage, DEB and Flatpak. AppImage works on any distro and is the one with automatic updates; DEB and Flatpak have no automatic updates, so you'll need to grab a new file yourself for each release.
 
 > **Note:** the Flatpak build isn't packaged with .NET, so on an immutable distro Vintage Story itself may not work through it yet.

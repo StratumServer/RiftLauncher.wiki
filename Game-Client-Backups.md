@@ -1,5 +1,3 @@
-# Installation Backups
-
 Backups save a compressed copy of an installation's data to a separate folder, so if a world gets corrupted you can restore a backup and keep playing.
 
 > **Note:** backups aren't a guarantee. If a world was already damaged before the backup ran, there's nothing a backup can do about it. Restoring one has never failed in practice, but treat it as a safety net, not a certainty.

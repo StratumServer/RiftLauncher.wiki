@@ -1,5 +1,3 @@
-# Install/Manage Mods
-
 Mods are downloaded from the official ModDB. RiftLauncher can install, update and uninstall them in a few clicks.
 
 ## Installing mods

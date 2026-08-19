@@ -1,5 +1,3 @@
-# Uninstall Vintage Story
-
 ## Uninstall a VS Version
 
 Uninstalling a version is a single button click. [Watch: uninstalling a version](https://www.youtube.com/watch?v=LJFy7mb1ztw)
