@@ -81,7 +81,7 @@ sudo pacman -S dotnet-runtime-7.0 dotnet-runtime-8.0 dotnet-runtime glibc openal
 sudo steamos-readonly enable
 ```
 
-This sequence was contributed by a SteamOS user; it hasn't been independently verified step by step.
+This sequence is inherited from the original VS Launcher docs; nobody on the current team has a Steam Deck, so it hasn't been verified step by step. If you run it and something is off, a report on the Discord would be very welcome.
 
 ### NixOS
 
