@@ -1,4 +1,4 @@
-RiftLauncher publishes three Linux build types: AppImage, DEB and Flatpak. AppImage works on any distro and is the one with automatic updates; DEB and Flatpak have no automatic updates, so you'll need to grab a new file yourself for each release.
+RiftLauncher publishes five Linux build types: AppImage, DEB, RPM, pacman and Flatpak. AppImage works on any distro. AppImage, DEB, RPM and pacman all update themselves automatically; Flatpak doesn't yet, so with it you'll need to grab a new file yourself for each release.
 
 > **Note:** the Flatpak build isn't packaged with .NET, so on an immutable distro Vintage Story itself may not work through it yet.
 
@@ -16,21 +16,33 @@ RiftLauncher publishes three Linux build types: AppImage, DEB and Flatpak. AppIm
 
 > **Note:** some users have reported that AppImageLauncher interferes with RiftLauncher's automatic updates. If you use it, make sure you're on the latest version when you install.
 
-## DEB or Flatpak
+## DEB, RPM or pacman
 
-Install either with a double-click, or from a terminal:
+Grab the file matching your distro's package manager from the [Releases page](https://github.com/StratumServer/RiftLauncher/releases) and install it once:
 
 ```sh
 sudo dpkg -i riftlauncher-X.X.X.deb
 # or
+sudo rpm -i riftlauncher-X.X.X.x86_64.rpm
+# or
+sudo pacman -U riftlauncher-X.X.X.pacman
+```
+
+Then just open RiftLauncher like any other app. From that point on the launcher updates itself: it downloads the next package and applies it through your package manager, so the package database stays consistent. Since installing a package needs elevated privileges, expect a system password prompt (`pkexec`, `sudo` or similar) each time an update applies.
+
+There's no repository or AUR package yet, so the first install is always a manual download; if you'd like to maintain one, say hi on the Discord.
+
+## Flatpak
+
+```sh
 flatpak install riftlauncher-X.X.X.flatpak
 ```
 
-Then just open RiftLauncher like any other app. Since neither of these builds auto-updates, check the Releases page for new versions yourself.
+Flatpak doesn't auto-update yet, so check the Releases page for new versions yourself.
 
 ### Moving your config between build types
 
-AppImage and DEB builds store their config under `~/.config`; Flatpak builds store it in Flatpak's own per-app data directory under `~/.var/app/`. If you switch build types and want to keep your installations, versions and settings, copy your `config.json` from the old location into the new one, then restart RiftLauncher.
+AppImage, DEB, RPM and pacman builds store their config under `~/.config`; Flatpak builds store it in Flatpak's own per-app data directory under `~/.var/app/`. If you switch build types and want to keep your installations, versions and settings, copy your `config.json` from the old location into the new one, then restart RiftLauncher.
 
 ## Installing Vintage Story's own dependencies
 
