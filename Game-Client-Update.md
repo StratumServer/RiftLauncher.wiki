@@ -1,5 +1,3 @@
-Updating is easy: download the new VS Version, then edit the Installation to point it at that version.
+# Update Vintage Story
 
-[Watch: updating Vintage Story](https://www.youtube.com/watch?v=Yzo_0RPL_hs)
-
-See also [Edit Installations](https://github.com/StratumServer/RiftLauncher/wiki/Game-Client-Edit-Installations).
+This page has moved to the [canonical RiftLauncher documentation site](https://riftlauncher.stratumvs.dev/docs/get-started/usage/game-client/update-vintage-story.html).

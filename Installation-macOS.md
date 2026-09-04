@@ -1,3 +1,3 @@
-macOS support is planned but not available yet. RiftLauncher cannot install or launch Vintage Story on macOS today.
+# macOS
 
-Follow the [GitHub Releases page](https://github.com/StratumServer/RiftLauncher/releases) or the [issue tracker](https://github.com/StratumServer/RiftLauncher/issues) for updates on macOS support.
+This page has moved to the [canonical RiftLauncher documentation site](https://riftlauncher.stratumvs.dev/docs/get-started/installation/macos.html).
